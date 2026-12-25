@@ -1,0 +1,114 @@
+DIALBMX  Berm Burners for The Major BBS v10              Install Guide  v0.1
+==============================================================================
+
+A multiplayer BMX racing game in isometric ANSI: 16 dirt tracks, 20 tricks.
+By Marc (Dialsoft) and Claude (Anthropic AI).
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).
+- Nothing else.  DIALBMX installs no runtimes and no registry entries.
+- Callers need ANSI turned on (any ANSI-BBS terminal; RIP terminals too).
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALBMX-v0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.  The installer will
+   not continue while the BBS is running.
+4. Add the game to a menu (see below) and start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALBMX-v0.1.zip into C:\BBSV10, keeping folders.
+3. Add the game to a menu (see below) and start the BBS.
+
+ADD IT TO A MENU
+The BBS only loads a module while a Menu Tree page uses it.  Add a module
+page for "Berm Burners" (for example under your games menu).  The audit
+trail shows DIALBMX LOADED at startup.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALBMX.DLL   the game
+    DIALBMX.MDF   module definition
+    DIALBMX.MSG   options and text (the BBS builds DIALBMX.MCV from it)
+In C:\BBSV10\DIALBMX:
+    DIALBMX.TXT   this guide        DIALBMX.RLN  release notes
+    DIALBMX-Uninstall.exe           uninstaller (installer version only)
+Created by the game (in C:\BBSV10\DIALBMX):
+    DIALBMX.DAT   players           DIALBMX.WLD  records, ghosts, news
+    DIALBMX.CFG   settings          DIALBMX.LOG  visits, only if turned on
+
+FIRST LOOK
+ENTER takes you to the pits with a rusty bike.  R shows the tracks, ENTER
+goes to the gate.  Down the hill, hold Up to pedal, press SPACE on a ramp to
+pop, and an arrow in the air for a trick.  The bottom line always shows what
+makes sense, and ? explains it all.
+
+    Up  pedal                Left Right  change lane      Down  brake, or
+    SPACE  hop, pop, and just before touching down        soak up rollers
+           a smooth landing                       B  burn (half a hype meter)
+    Arrows in the air: one for an easy trick, two quickly for a big one
+    In the pits:  R ride   J join   S shop   T trick book   G goals
+    Y  yell to those near you     /  PA to all     Q  leave
+    N  sound                      V  colors, effects, sound
+
+MUSIC AND SOUND
+DialComm and current versions of SyncTERM play everything: music with bass,
+chords and drums, and effects in stereo.  Every other program with ANSI music
+plays the same tunes and every effect on one voice.
+
+The game asks each terminal what it can play.  Many programs with ANSI music
+don't answer, so they stay silent until the caller does the sound check: S on
+the title screen (or V, then 5, in the pits).  It plays a short tune four ways
+and asks "did you hear it?".  Y, and it is remembered for good.
+    N  music and effects, effects only, or off
+In the terminal program, ANSI music must be switched on.  Setup screen 3 has
+the volumes.
+
+MONEY
+All money in the game is play money.  "Dollars per credit" on setup screen 2
+lets players buy some with their paid BBS credits (free credits don't count).
+It is 0 (not for sale) as delivered, and game money can't be turned back into
+credits.
+
+SYSOP SETTINGS
+On the title screen, holders of the CFGKEY key (default SYSOP) have:
+    1  Riding: speed, gravity, legs, tricks, crashes, computer riders, gate
+    2  Money and talk: winnings, stars needed, prices, credits, chat
+    3  Look and access: title, key to play, limits, colors, speed, sound
+    0  Begin a new season (clears records, ghosts, best riders and news)
+Changes are kept in DIALBMX\DIALBMX.CFG and work at once; nobody has to
+leave the game.  The same settings, with an explanation of each, are in
+DIALBMX.MSG (CNF, "DIALBMX Berm Burners" pages).  Set "Let the setup
+screens override these?" to NO to use only the CNF values.
+
+IF SOMETHING IS WRONG
+- DIALBMX OLD DIALBMX.MSG in the audit trail: a DIALBMX.MSG from another
+  version is in the BBS folder.  Install the one from this release.
+- DIALBMX RECORDS DAMAGED: the record file could not be read.  It was
+  renamed DIALBMX.WLD.BAD and a new one began.  Players are not touched.
+- A caller sees broken colors: V, then 1, for 16 colors.
+- A caller has a slow line: V, then 2, for fewer effects.  "Pop timing" on
+  setup screen 1 gives everybody more time on the ramps, and a lower
+  "Speed pct" slows the whole game down.
+- Letters or numbers appear with the music: N turns sound off; V, then 5,
+  finds the right player.
+- No sound: S on the title screen.  ANSI music has no volume of its own, so
+  the volume settings on setup screen 3 only turn it on (1-100) or off (0).
+
+UNINSTALL
+Run C:\BBSV10\DIALBMX\DIALBMX-Uninstall.exe with the BBS shut down, or
+delete the files listed above.  Remove the menu page.
+
+SOURCES
+The Major BBS v10 module SDK and Developer's Guide; MBBSEmu (MSG numbering);
+SyncTERM's CTerm manual (sound); ECMA-48 (ANSI), xterm's 256 colors, code page
+437; Marsaglia's xorshift; Bayer's dithering; Perlin's noise; Catmull's depth
+buffer; CRC-32 from RFC 1952.  All tracks, places, riders and products are
+made up.
+
+CREDITS
+Berm Burners (DIALBMX) by Marc (Dialsoft) - idea, design and testing - and
+Claude (Anthropic AI) - code, art, music, builds and tests.
