@@ -1,7 +1,6 @@
 # DIALBMX release notes
 
-> Berm Burners: a multiplayer BMX racing game in isometric ANSI for
-> The Major BBS v10
+> Berm Burners: multiplayer BMX racing in 3D ANSI for The Major BBS v10
 >
 > By Marc (Dialsoft) and Claude (Anthropic AI).
 
