@@ -1,14 +1,14 @@
 {
   "name": "DIALBMX",
   "description": "Berm Burners: multiplayer BMX racing in 3D ANSI for The Major BBS v10",
-  "version": "0.1.1",
-  "tag": "DIALBMX-v0.1.1",
-  "published": "2026-12-25",
-  "setup": "https://github.com/Dialsoft/dialbmx-releases/releases/download/DIALBMX-v0.1.1/DIALBMX-v0.1.1-Setup.exe",
-  "setup_size": 434563,
-  "zip": "https://github.com/Dialsoft/dialbmx-releases/releases/download/DIALBMX-v0.1.1/DIALBMX-v0.1.1.zip",
-  "zip_size": 177834,
-  "release": "https://github.com/Dialsoft/dialbmx-releases/releases/tag/DIALBMX-v0.1.1",
+  "version": "0.1.2",
+  "tag": "DIALBMX-v0.1.2",
+  "published": "2026-12-26",
+  "setup": "https://github.com/Dialsoft/dialbmx-releases/releases/download/DIALBMX-v0.1.2/DIALBMX-v0.1.2-Setup.exe",
+  "setup_size": 434621,
+  "zip": "https://github.com/Dialsoft/dialbmx-releases/releases/download/DIALBMX-v0.1.2/DIALBMX-v0.1.2.zip",
+  "zip_size": 178167,
+  "release": "https://github.com/Dialsoft/dialbmx-releases/releases/tag/DIALBMX-v0.1.2",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialbmx-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialbmx-releases/main/INSTALL.TXT"
 }
